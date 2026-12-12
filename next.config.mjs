@@ -5,8 +5,8 @@ const isProd = process.env.NODE_ENV === 'production';
 
 const nextConfig = {
     output: 'export', // 关键设置
-    basePath: isProd ? '/next-learn' : '',
-    assetPrefix: isProd ? '/next-learn/' : '',
+    //basePath: isProd ? '/next-learn' : '',
+    //assetPrefix: isProd ? '/next-learn/' : '',
 };
 
 export default nextConfig;
